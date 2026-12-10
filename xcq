@@ -1,0 +1,19 @@
+#!/usr/bin/python3
+"""xcq — serialise test runs that cannot share a machine.
+
+The lock's rationale lives in xcqlib/locks.py, the queue's in
+xcqlib/daemon.py. This file exists only to
+find the package: Homebrew's bin/xcq is a symlink into libexec, where xcqlib/
+sits beside this file, so the entry point resolves its own real path and puts
+that directory on the import path rather than using argv[0].
+"""
+
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.realpath(__file__)))
+
+from xcqlib.cli import main  # noqa: E402  (path must be set first)
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
