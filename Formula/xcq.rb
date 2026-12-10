@@ -2,8 +2,7 @@ class Xcq < Formula
   desc "Machine-wide reader-writer lock and queue for macOS test runs"
   homepage "https://github.com/bppdddqqqq/xcq"
   url "https://github.com/bppdddqqqq/xcq/archive/refs/tags/v1.0.0.tar.gz"
-  # Placeholder checksum until the v1.0.0 tag exists.
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "aec39d2be04ffa6ea1d92b8d9da203eb9320754a54ebac226c10655eb18477df"
   license "Apache-2.0"
   head "https://github.com/bppdddqqqq/xcq.git", branch: "main"
 
